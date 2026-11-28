@@ -1,4 +1,4 @@
-# Harmless Proposal ✨😈
+# Harmless Proposal ✨
 *README updated on: 28/11/2026.*
 
 ## Preview
@@ -16,17 +16,24 @@ Original implementation link (Instagram → @pycode.hubb): https://www.instagram
 I saw on Instagram, a Python script that would delete some of the user's files if they said no. It looked something like this (I switched up some prompts) : 
 <br>
 
-<img width="716" height="353" alt="image" src="https://github.com/user-attachments/assets/eac53481-5756-410c-8d85-556862cffef8" />
+<img width="709" height="353" alt="image" src="https://github.com/user-attachments/assets/7765a5bf-acf3-41c6-813d-f8573c4d74af" />
+
 
 I just added a file path that didn't exist, so nothing really happens to the user's files.
 
 So I thought, why not make my own implementation with Streamlit so I get to practice making a web app alongside some Python as well. Also, this was my first time trying Streamlit.
 
-The code consists of radio buttons, if-else conditions, and try-except to handle errors. I actually bypassed the error by commenting out the line that would remove a file, since the file doesn't exist anyway. 
+The code consists of:
+- Radio buttons.
+- Some file handling.
+- If-else conditions.
+- Try-except to handle errors.
+
+I actually bypassed the error by commenting out the line that would remove a file, since the file doesn't exist anyway. 
 
 In essence, this was a fun little coding project to build, that doesn't do much but was a good way to practice a little Python and explore a new framework. 
 
-## What I used to build this & any future implementations.
+## What I used to build this and any future implementations.
 **Tech stack:** Python, Streamlit
 <br>
 **Other tools I used:** Git, GitHub
