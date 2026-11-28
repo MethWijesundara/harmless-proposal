@@ -1,4 +1,4 @@
-# Harmless Proposal ✨😈
+# Harmless Proposal ✨
 *README updated on: 28/11/2026.*
 
 ## Preview
@@ -22,11 +22,17 @@ I just added a file path that didn't exist, so nothing really happens to the use
 
 So I thought, why not make my own implementation with Streamlit so I get to practice making a web app alongside some Python as well. Also, this was my first time trying Streamlit.
 
-The code consists of radio buttons, if-else conditions, and try-except to handle errors. I actually bypassed the error by commenting out the line that would remove a file, since the file doesn't exist anyway. 
+The code consists of:
+- Radio buttons.
+- Some file handling.
+- If-else conditions.
+- Try-except to handle errors.
+
+I actually bypassed the error by commenting out the line that would remove a file, since the file doesn't exist anyway. 
 
 In essence, this was a fun little coding project to build, that doesn't do much but was a good way to practice a little Python and explore a new framework. 
 
-## What I used to build this & any future implementations.
+## What I used to build this and any future implementations.
 **Tech stack:** Python, Streamlit
 <br>
 **Other tools I used:** Git, GitHub
