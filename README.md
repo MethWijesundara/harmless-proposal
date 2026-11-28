@@ -16,7 +16,8 @@ Original implementation link (Instagram → @pycode.hubb): https://www.instagram
 I saw on Instagram, a Python script that would delete some of the user's files if they said no. It looked something like this (I switched up some prompts) : 
 <br>
 
-<img width="716" height="353" alt="image" src="https://github.com/user-attachments/assets/eac53481-5756-410c-8d85-556862cffef8" />
+<img width="709" height="353" alt="image" src="https://github.com/user-attachments/assets/7765a5bf-acf3-41c6-813d-f8573c4d74af" />
+
 
 I just added a file path that didn't exist, so nothing really happens to the user's files.
 
