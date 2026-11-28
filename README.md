@@ -3,7 +3,11 @@
 
 ## Preview
 <br>
-https://github.com/user-attachments/assets/bac716a9-0f28-4662-b230-ed2bdeeb9e93
+
+
+https://github.com/user-attachments/assets/8c206275-d89b-4647-acda-2015ecbf6951
+
+
 
 ## About App
 Original implementation link (Instagram → @pycode.hubb): https://www.instagram.com/p/DgP9UxzjQc8/?hvrq=Y3B4ejQ5ZmticXlp
