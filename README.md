@@ -1,7 +1,3 @@
-
-https://github.com/user-attachments/assets/e565a845-a8f7-47e4-b197-e79455b2f187
-
-https://github.com/user-attachments/assets/b91aac49-7c19-4aef-86e0-dcb5a7360b87
 # Harmless Proposal ✨
 *README under work. Check on 29/11/2026 for an updated README. Thank you for your patience.*
 
