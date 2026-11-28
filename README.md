@@ -1,4 +1,4 @@
-# Harmless Proposal ✨
+# Harmless Proposal ✨😈
 *README updated on: 28/11/2026.*
 
 ## Preview
@@ -13,20 +13,33 @@ https://github.com/user-attachments/assets/8c206275-d89b-4647-acda-2015ecbf6951
 Original implementation link (Instagram → @pycode.hubb): https://www.instagram.com/p/DgP9UxzjQc8/?hvrq=Y3B4ejQ5ZmticXlp
 <br>
 
-I saw on Instagram, a Python script that would delete some of user's files if they said no (Instagram: @pycode.hubb) . It looked something like this: 
+I saw on Instagram, a Python script that would delete some of the user's files if they said no (Instagram: @pycode.hubb) . It looked something like this (I switched up some prompts) : 
 <br>
 
 <img width="716" height="353" alt="image" src="https://github.com/user-attachments/assets/eac53481-5756-410c-8d85-556862cffef8" />
 
 I just added a file path that didn't exist, so nothing really happens to the user's files.
 
-So I thought, why not make my own implementation with Streamlit so I get to practice making a web app alongside some Python as well. This is how it looked like: 
+So I thought, why not make my own implementation with Streamlit so I get to practice making a web app alongside some Python as well. Also, this was my first time trying Streamlit.
+
+The code consists of radio buttons, if-else conditions, and try-except to handle errors. I actually bypassed the error by commenting out the line that would remove a file, since the file doesn't exist anyway. 
+
+In essence, this was a fun little coding project to build, that doesn't do much but was a good way to practice a little Python and explore a new framework. 
 
 ## What I used to build this & any future implementations.
-<br> 
 **Tech stack:** Python, Streamlit
 <br>
 **Other tools I used:** Git, GitHub
 <br>
 **Future Implementations:**
 - Probably add a form to input time, location and some notes.
+
+## How to run this app locally.
+1. Clone (or copy the code into a Python file)
+  
+2. Install dependencies (Streamlit) which is mentioned in `requirements.txt` file
+  `pip install -r requirements.txt`
+If you're just installing Streamlit, use: `pip install streamlit` and give it a little moment.
+
+3. Run the application:
+`streamlit run harmless_proposal.py`
