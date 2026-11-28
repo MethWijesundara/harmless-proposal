@@ -42,11 +42,9 @@ In essence, this was a fun little coding project to build, that doesn't do much 
 - Probably add a form to input time, location and some notes.
 
 ## How to run this app locally.
-1. Clone (or copy the code into a Python file)
+1. Clone the repository (or copy the code into a Python file)
   
-2. Install dependencies (Streamlit) which is mentioned in `requirements.txt` file
-  `pip install -r requirements.txt`
-If you're just installing Streamlit, use: `pip install streamlit` and give it a little moment.
+2. Install dependencies (Streamlit) which is mentioned in `requirements.txt` using `pip install -r requirements.txt`. Using `pip install streamlit` will just install Streamlit.  
 
-3. Run the application:
+4. Run the application:
 `streamlit run harmless_proposal.py`
